@@ -160,7 +160,7 @@ This project was developed as part of **Smart India Hackathon (SIH) 2025**, focu
 
 ## 👨‍💻 Author
 
-**Harshit Gupta**
+**ADITYA MASANE**
 Deep Learning | Computer Vision | Machine Learning
 
 ---
